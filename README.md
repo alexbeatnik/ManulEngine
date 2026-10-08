@@ -4,13 +4,10 @@
 
 # ManulEngine
 
-[![PyPI](https://img.shields.io/pypi/v/manul-engine?label=PyPI&logo=pypi)](https://pypi.org/project/manul-engine/)
-[![Manul Engine Extension](https://img.shields.io/visual-studio-marketplace/v/alexbeatnik.manul-engine-extension?label=Manul%20Engine%20Extension&logo=visualstudiocode)](https://marketplace.visualstudio.com/items?itemName=alexbeatnik.manul-engine-extension)
-[![Manul Engine Extension (Open VSX)](https://img.shields.io/open-vsx/v/alexbeatnik/manul-engine-extension?label=Open%20VSX&logo=eclipse-ide)](https://open-vsx.org/extension/alexbeatnik/manul-engine-extension)
-[![MCP Server](https://img.shields.io/visual-studio-marketplace/v/manul-engine.manul-mcp-server?label=MCP%20Server&logo=visualstudiocode)](https://marketplace.visualstudio.com/items?itemName=manul-engine.manul-mcp-server)
-[![MCP Server (Open VSX)](https://img.shields.io/open-vsx/v/manul-engine/manul-mcp-server?label=MCP%20Server%20Open%20VSX&logo=eclipse-ide)](https://open-vsx.org/extension/manul-engine/manul-mcp-server)
-[![ManulAI Local Agent](https://img.shields.io/visual-studio-marketplace/v/manul-engine.manulai-local-agent?label=ManulAI%20Local%20Agent&logo=visualstudiocode)](https://marketplace.visualstudio.com/items?itemName=manul-engine.manulai-local-agent)
-[![Status: Alpha](https://img.shields.io/badge/status-alpha-d97706)](#status)
+> **This project is no longer maintained.** It has been replaced by
+> [Manul Browser](https://github.com/alexbeatnik/manul-browser): one engine, written in Go,
+> with Python and Node bindings (`pip install manul-browser`, `npm install manul-browser`).
+> There will be no further fixes or releases here.
 
 **A deterministic automation runtime for both humans and LLM agents.** Write (or generate) `.hunt` files in plain English; ManulEngine resolves every element with deterministic DOM heuristics and drives Chrome directly over the Chrome DevTools Protocol (CDP) — no Playwright, no selectors, no cloud APIs, no AI required.
 
